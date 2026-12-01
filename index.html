@@ -302,16 +302,9 @@ document.getElementById('sellForm').addEventListener('submit', e => {
   const time = document.getElementById('fTime').value;
   const area = document.getElementById('fArea').value.trim();
   const role = document.getElementById('fRole').value;
-  const msg = 'مرحبًا Morsi Car، أريد عرض سيارتي للبيع.
-
-الاسم: ' + name + '
-رقم الهاتف: ' + phone +
-    (wa ? '
-واتساب: ' + wa : '') + '
-أفضل وقت للتواصل: ' + time +
-    '
-المحافظة / المنطقة: ' + area + '
-الدور: ' + role;
+  const msg = 'مرحبًا Morsi Car، أريد عرض سيارتي للبيع.\n\nالاسم: ' + name + '\nرقم الهاتف: ' + phone +
+    (wa ? '\nواتساب: ' + wa : '') + '\nأفضل وقت للتواصل: ' + time +
+    '\nالمحافظة / المنطقة: ' + area + '\nالدور: ' + role;
   window.open(waLink(msg), '_blank');
 });
 render();
